@@ -4,3 +4,5 @@ build/
 dist/
 *.spec
 .venv/
+*.exe
+51烧录助手-源码.zip

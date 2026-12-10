@@ -7,7 +7,7 @@
 ## 使用
 
 1. 将实验板接入 USB，并打开板上 POWER1 电源开关。P5 处的两枚跳线帽分别连接 UTX–P30 和 URX–P31。
-2. 下载或自行构建 `51烧录助手.exe` 并双击运行。
+2. 从 [v1.0.0 发布页](https://github.com/2007user/puzhong-51-flasher/releases/tag/v1.0.0)下载 `Puzhong-51-Flasher-Windows.exe` 并双击运行，也可以按下文自行构建。
 3. 选择显示为 `USB-SERIAL CH340` 的串口，保持默认的“普中板自动冷启动”和 9600 波特率。
 4. 先点“检测芯片”，确认日志显示 ID `F002`。
 5. 选取 Keil 生成的 `.hex` 文件，点“烧录程序”。烧录前会再次确认，因为操作会覆盖芯片现有程序。
