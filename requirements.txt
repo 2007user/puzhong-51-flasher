@@ -1,0 +1,3 @@
+stcgal==1.6
+pyserial==3.5
+tqdm==4.70.1
